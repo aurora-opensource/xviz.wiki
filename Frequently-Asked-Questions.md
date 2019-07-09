@@ -1,5 +1,5 @@
 ### Does XVIZ support ROS?
-We are working on basic ROS bag support for conversion to XVIZ and viewing using  streetscape.gl.
+Basic support is provided with [@xviz/ros](https://github.com/uber/xviz/tree/master/modules/ros).
 
 In general, XVIZ is a data format and ROS messages can be converted into XVIZ messages. Deeper integration into the ROS ecosystem should be possible with existing projects such as [roslibjs](https://github.com/RobotWebTools/roslibjs), and we have some community development efforts such as https://github.com/uber/xviz/pull/418.  We are also hoping to get some basic instructions for how to use [rosbridge](http://wiki.ros.org/rosbridge_suite) in conjunction with XVIZ and streetscape.gl.
 
